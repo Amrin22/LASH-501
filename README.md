@@ -2,7 +2,7 @@
 
 A Storyline-style e-learning course for new lash technicians, built for a fictional studio, **JAECLO Lash & Hair Studio** (Houston, TX), and coached on screen by its founder, Jae Cole.
 
-**[Open the course →](https://amrin22.github.io/LASH-501/)**
+**[Open the course →](https://tolulope-pedro.github.io/The-Lash-Blueprint/)**
 
 ![The blueprint hub](preview.jpg)
 
